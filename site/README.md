@@ -26,13 +26,13 @@
 
 ## 三篇九章本的独立章稿
 
-[第一章　开源让更多人有能力自主创新](https://will-ww.github.io/COSP-Book/reading/strategy/chapter-01.html)保存单行本的八个页码和完整正文。编写与印刷基线见 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-27/chapter-01)。更新时同步 chapter.json 至 `research/library/strategy/c01.json`，核对 `chapter_view.py` 的源提交和文件校验值。检索项单列于 `CATALOG.strategyChapter1`，与原印本的 100 页、五篇十六章的 49 节分开。
+[第一章　开源让更多人有能力自主创新](https://will-ww.github.io/COSP-Book/reading/strategy/chapter-01.html)保存单行本的八个页码和完整正文。单行稿与图文记录见 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-27/chapter-01)。更新时同步 chapter.json 至 `research/library/strategy/c01.json`，核对 `chapter_view.py` 的版本目录和文件校验值。检索项单列于 `CATALOG.strategyChapter1`，与原印本的 100 页、五篇十六章的 49 节分开。
 
 ## 两册独立阅读
 
-[三篇九章印刷本](https://will-ww.github.io/COSP-Book/reading/strategy/)保留原印本页码、15 张图版和跨章链接，页码锚点写作 `reading/strategy/index.html#p88`。原件由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100) 保管。网站以 [strategy.py](../research/library/strategy.py) 校验并生成页面，向站内检索单独提供 `CATALOG.strategy.pages`，不使用五篇十六章版的章节编号和取材映射。
+[三篇九章印刷本](https://will-ww.github.io/COSP-Book/reading/strategy/)保留原印本页码、15 张图版和跨章链接，页码锚点写作 `reading/strategy/index.html#p88`。文稿与图版见 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100)。印样在仓外保管，清单以 `external_print_sha256` 记录其校验值。网站以 [strategy.py](../research/library/strategy.py) 校验并生成页面，向站内检索单独提供 `CATALOG.strategy.pages`，不使用五篇十六章版的章节编号和取材映射。
 
-更新本册时，将同一版的 full.md、15 张 plates/*.png 和 edition.json 同步到 research/library/strategy，并更新 strategy.py 中对应的原件提交号。单独检查可执行 `python3 research/library/strategy.py _public/reading/strategy`。全站构建会同时校验两册。
+更新本册时，将同一版的 full.md、15 张 plates/*.png 和 edition.json 同步到 research/library/strategy，并更新 strategy.py 中对应的版本目录。单独检查可执行 `python3 research/library/strategy.py _public/reading/strategy`。全站构建会同时校验两册。
 
 ## 五篇十六章联读
 

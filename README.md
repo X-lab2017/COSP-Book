@@ -27,7 +27,7 @@
 
 [讲读版编写宪法](https://github.com/will-ww/COSP-Foundation/blob/main/docs/constitution.md)　·　[研读版修订记录](docs/editorial-history.md)　·　[资源库](https://will-ww.github.io/COSP-Book/#/library)
 
-**版本辨识**　研读版沿用 `COSP-20261225-308`，原稿题作“全球视野下的中国开源之路”。原版书影、页码及引用保留。三篇九章的[早期 100 页试写本](https://will-ww.github.io/COSP-Book/reading/strategy/)及[当时的印刷 PDF](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100)供回查。讲读版现稿由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation) 独立维护。
+**版本辨识**　研读版沿用 `COSP-20261225-308`，原稿题作“全球视野下的中国开源之路”。原版书影、页码及引用保留。三篇九章的[早期 100 页试写本](https://will-ww.github.io/COSP-Book/reading/strategy/)及[当时的文稿与版本记录](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100)供回查。讲读版现稿由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation) 独立维护。
 
 ## 研读版导读
 
