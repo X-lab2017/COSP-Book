@@ -1,4 +1,6 @@
-# 《开源通识读本》撰稿与统稿
+# 《开源通识读本（研读版）》撰稿与统稿
+
+本仓库维护研读版，副标题为“开源创新的基本原理与方法”。[讲读版](https://github.com/will-ww/COSP-Foundation)独立维护三篇九章二十七讲。涉及两版共同的主张、事实、术语或证据，按[两版分工](docs/constitution.md#讲读版与研读版)检查受影响章目，在修订记录中注明结果。
 
 先读[编写宪法](docs/constitution.md)、[本轮决议](book/current/decisions.md)和[本章工作页](book/chapters/README.md)。[工作单](docs/chapter-workbook.md)与[写作样例](book/current/samples.md)供起稿，[印刷通过稿](book/print-baseline/README.md)保留文字和排版尺度。
 

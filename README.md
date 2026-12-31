@@ -1,17 +1,35 @@
-# 开源通识读本　COSP
+# 开源通识读本（研读版）
 
-**全球视野下的中国开源之路**　·　China’s Open Source Primer
+**开源创新的基本原理与方法**　·　China’s Open Source Primer
 
-## 选择读本
+**五篇十六章四十九节　·　148 目　·　308 页合订本**
 
-| 版本 | 阅读重点 | 在线阅读 | 原稿与版本记录 |
-| --- | --- | --- | --- |
-| 五篇十六章 · 308 页合订本 | 核心概念、重点学理、基本原理与方法 | [49 节全文](https://will-ww.github.io/COSP-Book/reading/) | [COSP-20261225-308](book/current/workbook.md) |
-| 三篇九章 · 100 页印刷本 | 国家战略、企业与产业、中国实践与共同治理 | [27 节全文](https://will-ww.github.io/COSP-Book/reading/strategy/) | [COSP-20261226-100 与印刷 PDF](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100) |
+[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[研读版工作本](book/current/workbook.md)　·　[全书目录](docs/outline.md)　·　[编写宪法](docs/constitution.md)　·　[讲读版 240 页专家终审稿](https://github.com/will-ww/COSP-Foundation/blob/main/editions/2026-12-31/lecture-240/README.md)
 
-两册独立编排，节号和页码各有所指。本仓库的 [book/current](book/current) 继续维护五篇十六章合订本。三篇九章印刷本由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation) 维护，在[资源库](https://will-ww.github.io/COSP-Book/#/library)中可按册检索篇章。
+本仓库维护研读版。读者可以沿着 [38 个核心概念](book/current/front/matrix.md#p26)认识开源，借助 [28 项重点学理](book/current/front/matrix.md#p27)理解开源世界如何运行，再把[十六章的基本原理与方法](book/current/methods.md)联系起来，透过开源观察人类的创新活动。
 
-## 五篇十六章合订本导读
+## 讲读版与研读版
+
+**开源如何将人类知识的积累转化为社会创新能力的积累？** 《开源通识读本》从两条路径追问这件事。
+
+| 版本与副标题 | 从哪里读起 | 读者与用途 |
+| --- | --- | --- |
+| [讲读版](https://github.com/will-ww/COSP-Foundation/blob/main/editions/2026-12-31/lecture-240/README.md) · 开源的价值、战略与产业实践 | 从中国发展的现实问题出发，形成对开源的战略认识与实践判断。三篇九章二十七讲。 | 党政领导干部、央国企及行业龙头企业决策者。适合干部培训、企业共读和决策研讨。 |
+| [研读版](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md) · 开源创新的基本原理与方法 | 从开源世界的运行规律出发，建立对开源的系统认识与独立分析能力。五篇十六章四十九节。 | 高校师生、研究人员、政策与产业工作者、社区建设者。适合课程教学、专题研修和系统自学。 |
+
+两版共享思想内核，独立成书，相互滋养。讲读版让读者遇见值得深思的问题，研读版让读者获得深入研究问题的能力。可以任选一版通读，也可以带着同一个问题往返查阅。
+
+### 一项提议没有被采纳，能看出什么？
+
+[讲读版第七章，第 168—169 页](https://github.com/will-ww/COSP-Foundation/blob/main/editions/2026-12-31/lecture-240/full.md#p168)请读者替一家小厂作选择。大厂发起一个项目，邀你派出一名得力的工程师。签字前，你想翻哪一份档案？不妨找找发起人提过、最后却没有办成的事。新办法会让一批旧设备停用，当时谁听取了小厂的意见？下次再议，依据还找得到吗？
+
+[研读版第九章，第 185 页](https://github.com/will-ww/COSP-Book/blob/main/book/chapters/09/manuscript.md#p185)把问题往前推了一步。提出异议的人可能掌握着旁人不知道的使用条件。怎样让这些知识进入共同判断？谁能影响决定，谁有权作出决定？再回到签字桌前，换一家小厂提出同样的证据，它能得到同样的复核机会吗？
+
+[讲读版编写宪法](https://github.com/will-ww/COSP-Foundation/blob/main/docs/constitution.md)　·　[研读版修订记录](docs/editorial-history.md)　·　[资源库](https://will-ww.github.io/COSP-Book/#/library)
+
+**版本辨识**　研读版沿用 `COSP-20261225-308`，原稿题作“全球视野下的中国开源之路”。原版书影、页码及引用保留。三篇九章的[早期 100 页试写本](https://will-ww.github.io/COSP-Book/reading/strategy/)及[当时的印刷 PDF](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100)供回查。讲读版现稿由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation) 独立维护。
+
+## 研读版导读
 
 > 开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。
 
@@ -90,4 +108,4 @@
 
 [图版与标识使用说明](book/v1.0/rights/使用说明.md)　·　[来源与核查方法](docs/sources.md)　·　[样书重建说明](book/v1.0/README.md)
 
-仓库保存可编辑稿件、数据、图版和重建程序。PDF、Word 与印前打样单独交付。转载含实拍照片的预览请同时保留署名和原许可。
+本仓库保存研读版可编辑稿件、数据、图版和重建程序。研读版 PDF、Word 与印前打样单独交付。转载含实拍照片的预览请同时保留署名和原许可。
