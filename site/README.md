@@ -24,6 +24,10 @@
 
 读者用题名、作者、DOI、编号或主题搜资料。书架存在本机，可将筛选结果导出为 JSON。专题和选材路径引用同一份目录。图谱只根据共读资料计算，首页的星系是一幅导览插图。所有页面均有可复制的地址，例如 [L141](https://will-ww.github.io/COSP-Book/#/record/L141)、[开源评价](https://will-ww.github.io/COSP-Book/#/item/C57) 和 [13.3 开源运营](https://will-ww.github.io/COSP-Book/#/section/13.3)。
 
+## 三篇九章本的独立章稿
+
+[第一章　开源让更多人有能力自主创新](https://will-ww.github.io/COSP-Book/reading/strategy/chapter-01.html)保存单行本的八个页码和完整正文。编写与印刷基线见 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-27/chapter-01)。更新时同步 chapter.json 至 `research/library/strategy/c01.json`，核对 `chapter_view.py` 的源提交和文件校验值。检索项单列于 `CATALOG.strategyChapter1`，与原印本的 100 页、五篇十六章的 49 节分开。
+
 ## 两册独立阅读
 
 [三篇九章印刷本](https://will-ww.github.io/COSP-Book/reading/strategy/)保留原印本页码、15 张图版和跨章链接，页码锚点写作 `reading/strategy/index.html#p88`。原件由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100) 保管。网站以 [strategy.py](../research/library/strategy.py) 校验并生成页面，向站内检索单独提供 `CATALOG.strategy.pages`，不使用五篇十六章版的章节编号和取材映射。

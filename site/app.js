@@ -18,8 +18,9 @@ const companionLink=(code,label)=>{
 };
 // This edition has its own page numbers. Do not reuse the 49-section crosswalk.
 const strategyLink=(page,label,cls='ghost')=>proseLink('strategy/index.html'+(page?'#p'+page:''),label,cls);
+const chapterOne=(page,label,cls='ghost')=>proseLink('strategy/chapter-01.html'+(page?'#p'+page:''),label,cls);
 const strategyIndex=Object.entries(window.CATALOG.strategy?.pages||{});
-const bookLinks=()=>primer?'<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'五篇十六章 · '+primer.pages+' 页','btn')+strategyLink(0,'三篇九章 · 100 页')+
+const bookLinks=()=>primer?'<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'五篇十六章 · '+primer.pages+' 页','btn')+strategyLink(0,'三篇九章 · 100 页')+chapterOne(0,'三篇九章 · 第一章单行本')+
  hit('chapters','按章阅读','ghost')+proseLink('introduction.html','导论 · 基本原理与方法')+
  proseLink('shelf.html','榕下书架 · 18 种')+oldIndex()+hit('archive','全文库与补件','ghost')+'</div>':'';
 const bookFeature=()=>primer?'<section class="panel">'+
@@ -34,7 +35,7 @@ const bookFeature=()=>primer?'<section class="panel">'+
  '<hr class="editionRule"><p>'+pill('印刷本')+'　三篇九章 · 27 节 · 54 目 · 100 页</p>'+
  '<p>国家为什么要大力发展开源？企业为什么要持续投入？各方怎样依托开放原子共建开源生态？</p>'+
  '<div class="buttons bookLinks">'+strategyLink(0,icon('book')+'读三篇九章','btn')+
- strategyLink(6,'全书知识总图')+strategyLink(87,'三个问题的回答')+strategyLink(91,'十组案例对读')+'</div>'+
+ strategyLink(6,'全书知识总图')+strategyLink(87,'三个问题的回答')+strategyLink(91,'十组案例对读')+chapterOne(0,'第一章扩写 · 开源让更多人有能力自主创新')+'</div>'+
  '<div class="tags">'+oldIndex(undefined,'tag')+'<a class="tag" href="cases/index.html">前版案例与出处</a>'+
  hit('archive','全文库与补件','tag')+'</div></section>':'';
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
@@ -436,6 +437,9 @@ function library(){
  const exact=fmt(q), valid=s=>tokens.every(t=>s.includes(t)), kw=x=>valid(fmt(x));
  const relevant=items.filter(x=>q&&kw([x.key,x.name,x.eq,x.q,x.definition].join(' '))).sort((a,b)=>Number(fmt(b.name).includes(exact))-Number(fmt(a.name).includes(exact)));
  const sc=S.has(q)?[S.get(q)]:sections.filter(x=>q&&kw([x.id,x.title,x.question,x.chapterTitle].join(' ')));
+ const ch1=(window.CATALOG.strategyChapter1||[]).filter(x=>q&&(
+   /^\d+\.\d+$/.test(q)?x.title.startsWith(q+'　'):kw(x.text)
+ ));
  const strategic=strategyIndex.filter(([n,title])=>q&&(
    /^\d+\.\d+$/.test(q)?title.startsWith(q+'　'):
    kw(title+' '+(n==='1'?'三篇九章 印刷本 100 页 COSP-20261226-100 决策 基金会版':''))
@@ -450,9 +454,10 @@ function library(){
  const f='<div class="filters">'+join(['',...families],k=>change({family:k,saved:''},(k||'全部资料')+' <small>'+records.filter(r=>!k||r.family===k).length+'</small>',!v('saved')&&v('family')===k))+change({saved:1,family:''},icon('bookmark',16)+'书架 '+memo.size,!!v('saved'))+'</div>';
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','前版资料章节',chapters,v('ch'),k=>'前版第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
- const focus=!v('saved')&&(matches.length||strategic.length||relevant.length||sc.length)?'<div class="matches">'+
+ const focus=!v('saved')&&(matches.length||strategic.length||ch1.length||relevant.length||sc.length)?'<div class="matches">'+
  (matches.length?'<b>五篇十六章</b>'+tags(matches.slice(0,5),currentTag):'')+
  (strategic.length?'<b>三篇九章</b>'+tags(strategic.slice(0,5),([n,title])=>strategyLink(n,h(title)+' · '+n+' 页','tag')):'')+
+ (ch1.length?'<b>三篇九章 · 第一章单行本</b>'+tags(ch1.slice(0,5),x=>chapterOne(x.page,h(x.title)+' · '+x.page+' 页','tag')):'')+
  (relevant.length?'<b>相关知识</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik):'')+
  (sc.length?'<b>前版资料索引</b>'+tags(sc.slice(0,3).map(x=>x.id),sk):'')+'</div>':'';
  return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+StoryDesk.refs('q',q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
